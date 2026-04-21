@@ -1,0 +1,13 @@
+{
+  "total_sessions": 1,
+  "leads_captured": 1,
+  "leads": [
+    {
+      "id": 1,
+      "name": "Pankaj",
+      "email": "pankaj@example.com",
+      "platform": "Youtube",
+      "captured_at": "2026-04-21 21:32:09"
+    }
+  ]
+}
