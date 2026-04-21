@@ -51,7 +51,7 @@ python test_agent.py
 
 ---
 
-## 🏗️ Architecture Explanation (~230 words)
+## 🏗️ Architecture Explanation 
 
 This project uses **LangGraph** because it is purpose-built for managing stateful, cyclical AI workflows. Unlike a simple LangChain sequential chain or an autonomous AutoGen multi-agent setup, LangGraph gives us a **deterministic state machine**. Each node is a Python function, each edge is an explicit transition, and the conditional router decides the path at runtime — perfectly matching the requirements of a lead-funnel agent where user intent can shift between questions and commitment across multiple turns.
 
